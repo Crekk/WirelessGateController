@@ -272,7 +272,7 @@ void handleRoot() {
   html += "<input type='file' name='update' accept='.bin'>";
   html += "<input type='submit' value='Upload firmware'>";
   html += "</form>";
-  html += "<p>Version 1.0.2</p>";
+  html += "<p>Version 1.0.3</p>";
   html += "</body></html>";
 
   webServer.send(200, "text/html", html);
@@ -506,7 +506,7 @@ void publishDiscovery() {
       "\"name\":\"Garage Controller\","
       "\"mf\":\"DIY\","
       "\"mdl\":\"Wireless Gate Controller v1.0\","
-      "\"sw\":\"1.0.2\","
+      "\"sw\":\"1.0.3\","
       "\"cu\":\"" + configUrl + "\""
     "}";
 

@@ -53,7 +53,7 @@ Home Assistant sends commands to the ESP32 through an MQTT broker. The ESP32 bri
 | PCB layers | 2 |
 | Microcontroller | ESP32-WROOM-32 DevKit (30-pin, USB-C, CH340, 4 MB) |
 | Power input | Regulated 5 V DC, screw terminal or 5.5 × 2.1 mm barrel jack |
-| Relays | 3 × NT73-2C-S12, 5 V coil, 12 A contact rating |
+| Relays | 3 × Forward Relays NT73-2C-S12, 5 V DC, SPDT, 12 A |
 | Relay drivers | 3 × BC337-40 NPN transistors, active HIGH |
 | Flyback protection | 3 × 1N5819 Schottky diodes, 1 A / 40 V |
 | Relay outputs | Normally open, potential-free contacts |

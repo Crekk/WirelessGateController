@@ -13,3 +13,7 @@ secrets.h
 
 # KiCad local history
 .history/
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
